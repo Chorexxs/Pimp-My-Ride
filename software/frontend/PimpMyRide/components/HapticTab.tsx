@@ -1,6 +1,8 @@
-import { BottomTabBarButtonProps } from '@react-navigation/bottom-tabs';
-import { PlatformPressable } from '@react-navigation/elements';
 import * as Haptics from 'expo-haptics';
+// Expo Router bundles its own copy of React Navigation, so the tab bar types and
+// the PlatformPressable component must come from that same copy.
+import type { BottomTabBarButtonProps } from 'expo-router/build/react-navigation/bottom-tabs/types';
+import { PlatformPressable } from 'expo-router/build/react-navigation/elements/PlatformPressable';
 
 export function HapticTab(props: BottomTabBarButtonProps) {
   return (
